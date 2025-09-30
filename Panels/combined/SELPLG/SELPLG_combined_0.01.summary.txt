@@ -1,0 +1,11 @@
+protein	SELPLG
+variant_type	combined
+r2	0.01
+input_before_missing	123
+excluded_by_missing	3
+input_after_missing	120
+kept_after_pruning	22
+removed_by_pruning	98
+mhc_input	50
+mhc_kept	1
+mhc_kept_pct	2.00

@@ -1,0 +1,11 @@
+protein	MLN
+variant_type	combined
+r2	0.01
+input_before_missing	245
+excluded_by_missing	2
+input_after_missing	243
+kept_after_pruning	22
+removed_by_pruning	221
+mhc_input	146
+mhc_kept	1
+mhc_kept_pct	0.68

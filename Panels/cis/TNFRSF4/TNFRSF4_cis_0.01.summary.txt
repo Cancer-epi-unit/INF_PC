@@ -1,0 +1,11 @@
+protein	TNFRSF4
+variant_type	cis
+r2	0.01
+input_before_missing	385
+excluded_by_missing	8
+input_after_missing	4
+kept_after_pruning	3
+removed_by_pruning	1
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

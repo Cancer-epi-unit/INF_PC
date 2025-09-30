@@ -1,0 +1,11 @@
+protein	LAIR1
+variant_type	combined
+r2	0.01
+input_before_missing	52
+excluded_by_missing	0
+input_after_missing	52
+kept_after_pruning	14
+removed_by_pruning	38
+mhc_input	23
+mhc_kept	1
+mhc_kept_pct	4.35

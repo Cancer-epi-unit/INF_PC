@@ -1,0 +1,11 @@
+protein	BTN3A2
+variant_type	combined
+r2	0.01
+input_before_missing	925
+excluded_by_missing	17
+input_after_missing	908
+kept_after_pruning	16
+removed_by_pruning	892
+mhc_input	660
+mhc_kept	3
+mhc_kept_pct	0.45

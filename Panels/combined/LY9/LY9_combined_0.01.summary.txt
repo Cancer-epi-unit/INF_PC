@@ -1,0 +1,11 @@
+protein	LY9
+variant_type	combined
+r2	0.01
+input_before_missing	128
+excluded_by_missing	0
+input_after_missing	128
+kept_after_pruning	27
+removed_by_pruning	101
+mhc_input	12
+mhc_kept	2
+mhc_kept_pct	16.67

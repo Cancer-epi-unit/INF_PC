@@ -1,0 +1,11 @@
+protein	IL17RB
+variant_type	combined
+r2	0.01
+input_before_missing	261
+excluded_by_missing	1
+input_after_missing	260
+kept_after_pruning	24
+removed_by_pruning	236
+mhc_input	115
+mhc_kept	1
+mhc_kept_pct	0.87

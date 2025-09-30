@@ -1,0 +1,11 @@
+protein	CLEC7A
+variant_type	combined
+r2	0.01
+input_before_missing	69
+excluded_by_missing	4
+input_after_missing	65
+kept_after_pruning	18
+removed_by_pruning	47
+mhc_input	3
+mhc_kept	1
+mhc_kept_pct	33.33

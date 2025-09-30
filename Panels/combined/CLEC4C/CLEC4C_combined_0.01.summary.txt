@@ -1,0 +1,11 @@
+protein	CLEC4C
+variant_type	combined
+r2	0.01
+input_before_missing	96
+excluded_by_missing	1
+input_after_missing	95
+kept_after_pruning	21
+removed_by_pruning	74
+mhc_input	20
+mhc_kept	1
+mhc_kept_pct	5.00

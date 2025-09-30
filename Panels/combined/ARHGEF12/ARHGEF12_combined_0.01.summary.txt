@@ -1,0 +1,11 @@
+protein	ARHGEF12
+variant_type	combined
+r2	0.01
+input_before_missing	7
+excluded_by_missing	0
+input_after_missing	7
+kept_after_pruning	3
+removed_by_pruning	4
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

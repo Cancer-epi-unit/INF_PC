@@ -1,0 +1,11 @@
+protein	FCRL2
+variant_type	combined
+r2	0.01
+input_before_missing	342
+excluded_by_missing	9
+input_after_missing	333
+kept_after_pruning	35
+removed_by_pruning	298
+mhc_input	219
+mhc_kept	1
+mhc_kept_pct	0.46

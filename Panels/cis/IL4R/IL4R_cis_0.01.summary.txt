@@ -1,0 +1,11 @@
+protein	IL4R
+variant_type	cis
+r2	0.01
+input_before_missing	50
+excluded_by_missing	1
+input_after_missing	13
+kept_after_pruning	3
+removed_by_pruning	10
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

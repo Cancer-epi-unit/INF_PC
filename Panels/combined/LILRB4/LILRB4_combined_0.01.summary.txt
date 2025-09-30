@@ -1,0 +1,11 @@
+protein	LILRB4
+variant_type	combined
+r2	0.01
+input_before_missing	847
+excluded_by_missing	14
+input_after_missing	833
+kept_after_pruning	13
+removed_by_pruning	820
+mhc_input	703
+mhc_kept	2
+mhc_kept_pct	0.28

@@ -1,0 +1,11 @@
+protein	ESM1
+variant_type	combined
+r2	0.01
+input_before_missing	65
+excluded_by_missing	0
+input_after_missing	65
+kept_after_pruning	22
+removed_by_pruning	43
+mhc_input	1
+mhc_kept	1
+mhc_kept_pct	100.00

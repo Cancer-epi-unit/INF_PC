@@ -1,0 +1,11 @@
+protein	PRSS8
+variant_type	combined
+r2	0.01
+input_before_missing	123
+excluded_by_missing	1
+input_after_missing	122
+kept_after_pruning	19
+removed_by_pruning	103
+mhc_input	23
+mhc_kept	1
+mhc_kept_pct	4.35

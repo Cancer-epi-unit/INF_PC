@@ -1,0 +1,11 @@
+protein	FCAR
+variant_type	combined
+r2	0.01
+input_before_missing	180
+excluded_by_missing	0
+input_after_missing	180
+kept_after_pruning	29
+removed_by_pruning	151
+mhc_input	32
+mhc_kept	2
+mhc_kept_pct	6.25

@@ -1,0 +1,11 @@
+protein	IL12B
+variant_type	combined
+r2	0.01
+input_before_missing	324
+excluded_by_missing	3
+input_after_missing	321
+kept_after_pruning	23
+removed_by_pruning	298
+mhc_input	223
+mhc_kept	2
+mhc_kept_pct	0.90

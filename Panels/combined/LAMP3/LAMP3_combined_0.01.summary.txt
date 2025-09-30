@@ -1,0 +1,11 @@
+protein	LAMP3
+variant_type	combined
+r2	0.01
+input_before_missing	103
+excluded_by_missing	1
+input_after_missing	102
+kept_after_pruning	20
+removed_by_pruning	82
+mhc_input	36
+mhc_kept	3
+mhc_kept_pct	8.33

@@ -1,0 +1,11 @@
+protein	PCDH1
+variant_type	combined
+r2	0.01
+input_before_missing	50
+excluded_by_missing	0
+input_after_missing	50
+kept_after_pruning	10
+removed_by_pruning	40
+mhc_input	5
+mhc_kept	1
+mhc_kept_pct	20.00

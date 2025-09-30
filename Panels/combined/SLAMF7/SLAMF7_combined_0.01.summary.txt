@@ -1,0 +1,11 @@
+protein	SLAMF7
+variant_type	combined
+r2	0.01
+input_before_missing	280
+excluded_by_missing	5
+input_after_missing	275
+kept_after_pruning	22
+removed_by_pruning	253
+mhc_input	128
+mhc_kept	1
+mhc_kept_pct	0.78

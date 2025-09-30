@@ -1,0 +1,11 @@
+protein	VEGFA
+variant_type	combined
+r2	0.01
+input_before_missing	49
+excluded_by_missing	1
+input_after_missing	48
+kept_after_pruning	15
+removed_by_pruning	33
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

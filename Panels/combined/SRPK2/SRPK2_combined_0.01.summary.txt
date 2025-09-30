@@ -1,0 +1,11 @@
+protein	SRPK2
+variant_type	combined
+r2	0.01
+input_before_missing	17
+excluded_by_missing	0
+input_after_missing	17
+kept_after_pruning	7
+removed_by_pruning	10
+mhc_input	2
+mhc_kept	1
+mhc_kept_pct	50.00

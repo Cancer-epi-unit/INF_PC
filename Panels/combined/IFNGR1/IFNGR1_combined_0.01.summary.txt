@@ -1,0 +1,11 @@
+protein	IFNGR1
+variant_type	combined
+r2	0.01
+input_before_missing	105
+excluded_by_missing	1
+input_after_missing	104
+kept_after_pruning	23
+removed_by_pruning	81
+mhc_input	20
+mhc_kept	1
+mhc_kept_pct	5.00

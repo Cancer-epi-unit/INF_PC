@@ -1,0 +1,11 @@
+protein	CCL20
+variant_type	combined
+r2	0.01
+input_before_missing	51
+excluded_by_missing	0
+input_after_missing	51
+kept_after_pruning	6
+removed_by_pruning	45
+mhc_input	41
+mhc_kept	1
+mhc_kept_pct	2.44

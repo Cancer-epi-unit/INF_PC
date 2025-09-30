@@ -1,0 +1,11 @@
+protein	GZMB
+variant_type	combined
+r2	0.01
+input_before_missing	259
+excluded_by_missing	1
+input_after_missing	258
+kept_after_pruning	14
+removed_by_pruning	244
+mhc_input	179
+mhc_kept	1
+mhc_kept_pct	0.56

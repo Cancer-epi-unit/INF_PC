@@ -1,0 +1,11 @@
+protein	LTA
+variant_type	cis
+r2	0.01
+input_before_missing	770
+excluded_by_missing	20
+input_after_missing	2
+kept_after_pruning	1
+removed_by_pruning	1
+mhc_input	2
+mhc_kept	1
+mhc_kept_pct	50.00

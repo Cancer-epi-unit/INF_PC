@@ -1,0 +1,11 @@
+protein	CTRC
+variant_type	combined
+r2	0.01
+input_before_missing	254
+excluded_by_missing	2
+input_after_missing	252
+kept_after_pruning	24
+removed_by_pruning	228
+mhc_input	89
+mhc_kept	1
+mhc_kept_pct	1.12

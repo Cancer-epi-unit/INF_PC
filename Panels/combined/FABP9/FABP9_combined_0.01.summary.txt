@@ -1,0 +1,11 @@
+protein	FABP9
+variant_type	combined
+r2	0.01
+input_before_missing	167
+excluded_by_missing	0
+input_after_missing	167
+kept_after_pruning	27
+removed_by_pruning	140
+mhc_input	14
+mhc_kept	1
+mhc_kept_pct	7.14

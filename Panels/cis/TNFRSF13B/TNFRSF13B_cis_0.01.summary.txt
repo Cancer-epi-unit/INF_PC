@@ -1,0 +1,11 @@
+protein	TNFRSF13B
+variant_type	cis
+r2	0.01
+input_before_missing	100
+excluded_by_missing	4
+input_after_missing	5
+kept_after_pruning	4
+removed_by_pruning	1
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

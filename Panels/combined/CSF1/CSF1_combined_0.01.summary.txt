@@ -1,0 +1,11 @@
+protein	CSF1
+variant_type	combined
+r2	0.01
+input_before_missing	132
+excluded_by_missing	1
+input_after_missing	131
+kept_after_pruning	14
+removed_by_pruning	117
+mhc_input	77
+mhc_kept	1
+mhc_kept_pct	1.30

@@ -1,0 +1,11 @@
+protein	IFNGR1
+variant_type	cis
+r2	0.01
+input_before_missing	105
+excluded_by_missing	1
+input_after_missing	5
+kept_after_pruning	2
+removed_by_pruning	3
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

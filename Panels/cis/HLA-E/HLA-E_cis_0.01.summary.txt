@@ -1,0 +1,11 @@
+protein	HLA-E
+variant_type	cis
+r2	0.01
+input_before_missing	829
+excluded_by_missing	18
+input_after_missing	3
+kept_after_pruning	1
+removed_by_pruning	2
+mhc_input	3
+mhc_kept	1
+mhc_kept_pct	33.33

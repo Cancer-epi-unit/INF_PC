@@ -1,0 +1,11 @@
+protein	IL4R
+variant_type	combined
+r2	0.01
+input_before_missing	50
+excluded_by_missing	1
+input_after_missing	49
+kept_after_pruning	14
+removed_by_pruning	35
+mhc_input	6
+mhc_kept	1
+mhc_kept_pct	16.67

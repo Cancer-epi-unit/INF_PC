@@ -1,0 +1,11 @@
+protein	HLA-DRA
+variant_type	cis
+r2	0.01
+input_before_missing	810
+excluded_by_missing	17
+input_after_missing	7
+kept_after_pruning	3
+removed_by_pruning	4
+mhc_input	7
+mhc_kept	3
+mhc_kept_pct	42.86

@@ -1,0 +1,11 @@
+protein	IL5RA
+variant_type	combined
+r2	0.01
+input_before_missing	383
+excluded_by_missing	6
+input_after_missing	377
+kept_after_pruning	29
+removed_by_pruning	348
+mhc_input	227
+mhc_kept	1
+mhc_kept_pct	0.44

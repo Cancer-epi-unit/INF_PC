@@ -1,0 +1,11 @@
+protein	CCL21
+variant_type	combined
+r2	0.01
+input_before_missing	135
+excluded_by_missing	2
+input_after_missing	133
+kept_after_pruning	12
+removed_by_pruning	121
+mhc_input	90
+mhc_kept	1
+mhc_kept_pct	1.11

@@ -1,0 +1,11 @@
+protein	RAB6A
+variant_type	combined
+r2	0.01
+input_before_missing	104
+excluded_by_missing	0
+input_after_missing	104
+kept_after_pruning	10
+removed_by_pruning	94
+mhc_input	38
+mhc_kept	1
+mhc_kept_pct	2.63

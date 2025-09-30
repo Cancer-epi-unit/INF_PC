@@ -1,0 +1,11 @@
+protein	TNFRSF13C
+variant_type	combined
+r2	0.01
+input_before_missing	131
+excluded_by_missing	7
+input_after_missing	124
+kept_after_pruning	16
+removed_by_pruning	108
+mhc_input	18
+mhc_kept	1
+mhc_kept_pct	5.56

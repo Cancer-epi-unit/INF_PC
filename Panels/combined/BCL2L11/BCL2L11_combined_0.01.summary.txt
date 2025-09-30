@@ -1,0 +1,11 @@
+protein	BCL2L11
+variant_type	combined
+r2	0.01
+input_before_missing	115
+excluded_by_missing	0
+input_after_missing	115
+kept_after_pruning	15
+removed_by_pruning	100
+mhc_input	3
+mhc_kept	1
+mhc_kept_pct	33.33

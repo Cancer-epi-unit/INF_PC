@@ -1,0 +1,11 @@
+protein	PAPPA
+variant_type	combined
+r2	0.01
+input_before_missing	70
+excluded_by_missing	1
+input_after_missing	69
+kept_after_pruning	15
+removed_by_pruning	54
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

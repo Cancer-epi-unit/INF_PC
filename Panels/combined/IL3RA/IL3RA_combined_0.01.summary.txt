@@ -1,0 +1,11 @@
+protein	IL3RA
+variant_type	combined
+r2	0.01
+input_before_missing	122
+excluded_by_missing	1
+input_after_missing	121
+kept_after_pruning	22
+removed_by_pruning	99
+mhc_input	39
+mhc_kept	1
+mhc_kept_pct	2.56

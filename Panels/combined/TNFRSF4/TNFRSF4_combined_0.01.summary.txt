@@ -1,0 +1,11 @@
+protein	TNFRSF4
+variant_type	combined
+r2	0.01
+input_before_missing	385
+excluded_by_missing	8
+input_after_missing	377
+kept_after_pruning	14
+removed_by_pruning	363
+mhc_input	265
+mhc_kept	1
+mhc_kept_pct	0.38

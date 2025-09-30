@@ -1,0 +1,11 @@
+protein	IL15
+variant_type	combined
+r2	0.01
+input_before_missing	372
+excluded_by_missing	3
+input_after_missing	369
+kept_after_pruning	24
+removed_by_pruning	345
+mhc_input	262
+mhc_kept	1
+mhc_kept_pct	0.38

@@ -1,0 +1,11 @@
+protein	FASLG
+variant_type	combined
+r2	0.01
+input_before_missing	209
+excluded_by_missing	5
+input_after_missing	204
+kept_after_pruning	36
+removed_by_pruning	168
+mhc_input	50
+mhc_kept	1
+mhc_kept_pct	2.00

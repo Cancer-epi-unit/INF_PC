@@ -1,0 +1,11 @@
+protein	DFFA
+variant_type	combined
+r2	0.01
+input_before_missing	26
+excluded_by_missing	0
+input_after_missing	26
+kept_after_pruning	13
+removed_by_pruning	13
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

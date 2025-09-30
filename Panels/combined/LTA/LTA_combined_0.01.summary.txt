@@ -1,0 +1,11 @@
+protein	LTA
+variant_type	combined
+r2	0.01
+input_before_missing	770
+excluded_by_missing	20
+input_after_missing	750
+kept_after_pruning	25
+removed_by_pruning	725
+mhc_input	654
+mhc_kept	14
+mhc_kept_pct	2.14

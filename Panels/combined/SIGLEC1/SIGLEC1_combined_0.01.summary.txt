@@ -1,0 +1,11 @@
+protein	SIGLEC1
+variant_type	combined
+r2	0.01
+input_before_missing	222
+excluded_by_missing	2
+input_after_missing	220
+kept_after_pruning	39
+removed_by_pruning	181
+mhc_input	44
+mhc_kept	1
+mhc_kept_pct	2.27

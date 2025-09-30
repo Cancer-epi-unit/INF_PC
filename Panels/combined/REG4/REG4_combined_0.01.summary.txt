@@ -1,0 +1,11 @@
+protein	REG4
+variant_type	combined
+r2	0.01
+input_before_missing	35
+excluded_by_missing	1
+input_after_missing	34
+kept_after_pruning	12
+removed_by_pruning	22
+mhc_input	2
+mhc_kept	1
+mhc_kept_pct	50.00

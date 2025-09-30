@@ -1,0 +1,11 @@
+protein	AGER
+variant_type	cis
+r2	0.01
+input_before_missing	466
+excluded_by_missing	6
+input_after_missing	9
+kept_after_pruning	5
+removed_by_pruning	4
+mhc_input	9
+mhc_kept	5
+mhc_kept_pct	55.56

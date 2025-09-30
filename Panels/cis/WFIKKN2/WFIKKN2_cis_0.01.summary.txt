@@ -1,0 +1,11 @@
+protein	WFIKKN2
+variant_type	cis
+r2	0.01
+input_before_missing	93
+excluded_by_missing	0
+input_after_missing	11
+kept_after_pruning	4
+removed_by_pruning	7
+mhc_input	0
+mhc_kept	0
+mhc_kept_pct	0.00

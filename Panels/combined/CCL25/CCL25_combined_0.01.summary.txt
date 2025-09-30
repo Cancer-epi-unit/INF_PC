@@ -1,0 +1,11 @@
+protein	CCL25
+variant_type	combined
+r2	0.01
+input_before_missing	234
+excluded_by_missing	3
+input_after_missing	231
+kept_after_pruning	21
+removed_by_pruning	210
+mhc_input	21
+mhc_kept	1
+mhc_kept_pct	4.76
